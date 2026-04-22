@@ -9,6 +9,6 @@ A simple and clean navigation bar built using HTML and CSS. This project demonst
 - Lightweight and fast
 
 ## Tech Used 
--- HTML5
--- CSS3
+- HTML5
+- CSS3
 
