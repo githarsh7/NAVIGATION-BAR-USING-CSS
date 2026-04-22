@@ -12,3 +12,8 @@ A simple and clean navigation bar built using HTML and CSS. This project demonst
 - HTML5
 - CSS3
 
+## Connect With Me 🤝 : 
+- LinkedIn : [HARSHAA SG](https://www.linkedin.com/in/harshaasg)  
+- Gmail : harshaavardhan8@gmail.com
+
+🙌🏼 feel free to give feedback 
