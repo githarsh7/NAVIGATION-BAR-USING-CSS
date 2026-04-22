@@ -1,0 +1,35 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 30px;
+    background-color: olive;
+    color: white;
+}
+.logo{
+    font-size: 21px;
+    font-weight: bold;
+}
+.nav-link{
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+.nav-link a{
+    color: antiquewhite;
+    text-decoration: none;
+}
+.btn{
+    background-color: white;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+.btn:hover{
+    background-color: aquamarine;
+}
